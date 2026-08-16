@@ -1,7 +1,0 @@
-{
-  "name": "Trekko",
-  "description": "Smart Travel Assistance for Himalayan Expeditions with integrated maps, weather, and itinerary planning.",
-  "requestFramePermissions": [
-    "geolocation"
-  ]
-}

@@ -1,0 +1,84 @@
+
+
+/* Remove default margins */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Custom classes for the student project */
+.trek-card-hover:hover {
+  transform: translateY(-5px);
+  transition: transform 0.3s ease;
+}
+
+/* Hide scrollbar but keep functionality */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* 🏔️ TREKKO PROFESSIONAL PRINT STYLES */
+@media print {
+  body {
+    background: white !important;
+    color: black !important;
+  }
+
+  /* Force background colors and images to print */
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  /* Hide navigation and UI controls */
+  .print\:hidden,
+  nav,
+  button,
+  .no-print {
+    display: none !important;
+  }
+
+  /* Optimize layout for A4 */
+  .max-w-7xl {
+    max-width: 100% !important;
+    padding: 0 !important;
+  }
+
+  /* Ensure the itinerary details are visible */
+  .lg\:col-span-6 {
+    width: 100% !important;
+  }
+
+  .lg\:col-span-3 {
+    display: block !important;
+    width: 100% !important;
+    position: relative !important;
+    top: 0 !important;
+  }
+
+  /* Page breaks for itinerary days */
+  .itinerary-day {
+    page-break-inside: avoid;
+    margin-bottom: 20px;
+  }
+
+  /* Header adjustments */
+  header {
+    border-bottom: 2px solid #eee;
+    padding-bottom: 20px !important;
+    margin-bottom: 30px !important;
+  }
+
+  /* Make sure inputs and textareas show content clearly */
+  input, textarea {
+    border: none !important;
+    background: transparent !important;
+    padding: 0 !important;
+    font-size: 14px !important;
+  }
+}
